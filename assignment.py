@@ -21,7 +21,7 @@ def create_2d_array():
                      [4, 5, 6]])
 
 print("2D Array:")
-print(arr2)
+
 
 
 def array_operations(arr):
@@ -33,7 +33,7 @@ def array_operations(arr):
     Returns:
         tuple: (mean, std_dev, max_value)
     """
-    a = np.array([10, 20, 30, 40])
+a = np.array([10, 20, 30, 40])
 b = np.array([1, 2, 3, 4])
 
 print("Addition:", a + b)
@@ -66,7 +66,8 @@ def read_csv_file(filepath):
         pandas.DataFrame: Loaded dataframe
     """
     # Read CSV file
-df = pd.read_csv("students.csv")
+filepath = r"C:\Users\samhi\OneDrive\Desktop\Gen A\Assignment\numpy_pandas\data\sample-data.csv"
+df = pd.read_csv(filepath)
 
 # Display dataset
 print(df)
@@ -84,7 +85,7 @@ def handle_missing_values(df):
     Returns:
         pandas.DataFrame: Cleaned dataframe
     """
-    data = {
+data = {
     'Name': ['John', 'Alice', 'Bob', 'David'],
     'Age': [20, np.nan, 21, 23],
     'Marks': [85, 90, np.nan, 95]
